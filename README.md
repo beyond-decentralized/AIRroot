@@ -20,9 +20,9 @@ All AIR projects share common libraries (mostly self-defined) and it makes sense
 
 3. from AIRroot directory run:  
 
-* npm i -g pnpm
-* npm install -g --allow-scripts=pnpm
-* pnpm approve-builds   (select esbuild and press enter)
+* npm i -g pnpm    (might need 'sudo npm i -g pnpm')
+* npm install -g --allow-scripts=pnpm   (might need 'sudo ...')
+* pnpm approve-builds   (if prompted select esbuild and press enter)
 * pnpm add-external-dependencies
 * pnpm install-ts-patch
 * pnpm wire-dependencies
