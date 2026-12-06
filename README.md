@@ -26,12 +26,32 @@ All AIR projects share common libraries (mostly self-defined) and it makes sense
 * pnpm wire-dependencies
 * pnpm clean-build
 
-
-
 Now you should only have to re-run add-external-dependencies if external dependencies were added or changed.  You only need to re-run ts-patch if you are changing the different version
 of Typescript.
 
 Likewise, you only have to run wire-dependencies if any of the dependencies (internal or external) were changed.
+
+## Running [Filecoin Milestone 4 demo](https://youtu.be/F6wNVUD4Ud0?si=-pizyD-pz9rh2CqF)
+
+1. from terminal in AIRline/UIs/angular run:
+
+npm run start-conversations
+
+2. from another terminal in AIRline/UIs/angular run:
+
+npm run start-tasks
+
+3. from terminal in AIRbridge/UI/ionic run:
+
+npm run start
+
+4. from terminal in AIRway/in-memory-server run:
+
+npm run serve
+
+When opening the first window (Alice) after signing up make sure the 3 App iframes are in DOM (at the bottom) before creating The Goal.
+
+NOTE: Demo UIs are not perfect, make sure to click exactly the same buttons in the same order as in the demo.  Subsequently, use DevTools to put breakpoints and inspect the runtime flow.  App code in iframes is a good start.  On the framework side AIRport/engines/terminal/src/core/repository/RepositoryManager.ts createRepository() is a good place to watch.
 
 ## Running from a given library on
 
