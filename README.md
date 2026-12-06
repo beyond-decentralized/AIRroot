@@ -21,13 +21,14 @@ All AIR projects share common libraries (mostly self-defined) and it makes sense
 3 run:  
 
 * npm i -g pnpm
+* npm install -g --allow-scripts=pnpm
+* pnpm approve-builds   (select esbuild and press enter)
 * pnpm add-external-dependencies
 * pnpm install-ts-patch
 * pnpm wire-dependencies
 * pnpm clean-build
 
-Now you should only have to re-run add-external-dependencies if external dependencies were added or changed.  You only need to re-run ts-patch if you are changing the different version
-of Typescript.
+You should only have to re-run add-external-dependencies if external dependencies were added or changed.  You only need to re-run ts-patch if you are changing the different version of Typescript.
 
 Likewise, you only have to run wire-dependencies if any of the dependencies (internal or external) were changed.
 
@@ -49,7 +50,11 @@ npm run start
 
 npm run serve
 
-When opening the first window (Alice) after signing up make sure the 3 App iframes are in DOM (at the bottom) before creating The Goal.
+5. navigate the first browser tab to:
+
+https://localhost:4200/tabs/ui/localhost:3003
+
+When opening the first window (Alice) after signing up make sure the 3 App iframes are in DOM (at the bottom, in the Elements tab of Developer Tools) before creating The Goal.
 
 NOTE: Demo UIs are not perfect, make sure to click exactly the same buttons in the same order as in the demo.  Subsequently, use DevTools to put breakpoints and inspect the runtime flow.  App code in iframes is a good start.  On the framework side AIRport/engines/terminal/src/core/repository/RepositoryManager.ts createRepository() is a good place to watch.
 
