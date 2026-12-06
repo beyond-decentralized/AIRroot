@@ -79,3 +79,7 @@ If you get unexpected missing dependencies (event though they are present in nod
   wire-dependencies
   
   clean-build
+
+## If it goes and doesn't work
+
+What would happen if AIR "[boils](https://youtu.be/MpBSgHKYqJY?si=jsDr0TVUb2xFVd0b) the ocean"?  Well aliens would [claim](https://youtu.be/RTXszRHc0qs?si=hhW_pthlw9v_bxjs) the Western Hemoshere and we would have to allow [turning](https://youtu.be/ujxDA9VsQG4?si=nbzGqUI0-p8BMOHd) off of Verona's Via Roma, remove the telescope from Greenwich and either [move it](https://youtu.be/IP0sGH23TUk?si=_mY5u0cOGQP0NdOX) to NC Grande Terre, or [bite the bullet](https://youtu.be/IzyLMbl0Bh0?si=eaA7FMv8ohIuvtLU), build a seismograph station at the Chad-Libya-Niger border and [start](https://youtu.be/uzZaGWHeDlw?si=_iCAuOkjuGyWkv3L) bringing the [bright](https://data-independence-network.github.io/presentations/) future to America.
