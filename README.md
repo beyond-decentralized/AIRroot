@@ -9,16 +9,16 @@ All AIR projects share common libraries (mostly self-defined) and it makes sense
 
 ## Build Directions:
 
-1 First clone AIRroot
+1. First clone AIRroot
 
-2 Directly in AIRroot directory clone all other AIR projects:
+2. Directly in AIRroot directory clone the following other AIR projects:
 
 * AIRbridge
 * AIRline
 * AIRport
 * AIRWay
 
-3 run:  
+3. from AIRroot directory run:  
 
 * npm i -g pnpm
 * npm install -g --allow-scripts=pnpm
@@ -53,6 +53,8 @@ npm run serve
 5. navigate the first browser tab to:
 
 https://localhost:4200/tabs/ui/localhost:3003
+
+Notice the https protocol being used.
 
 When opening the first window (Alice) after signing up make sure the 3 App iframes are in DOM (at the bottom, in the Elements tab of Developer Tools) before creating The Goal.
 
